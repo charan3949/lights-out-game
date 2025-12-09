@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lights Out – Modern Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Lights Out</h1>
+
+        <div class="controls">
+            <button id="newGameBtn">New Game</button>
+
+            <select id="boardSizeSelect">
+                <option value="5">5 × 5</option>
+                <option value="3">3 × 3</option>
+                <option value="4">4 × 4</option>
+                <option value="6">6 × 6</option>
+                <option value="7">7 × 7</option>
+                <option value="8">8 × 8</option>
+                <option value="9">9 × 9</option>
+                <option value="10">10 × 10</option>
+            </select>
+
+            <button id="darkModeBtn">🌙 Dark Mode</button>
+        </div>
+    </header>
+
+    <div id="gameBoard" class="grid"></div>
+
+    <!-- ADDENDUM -->
+    <section id="addendum" style="max-width: 750px; margin: 60px auto; text-align: left;">
+        <h2 style="font-size: 26px;">Addendum</h2>
+
+        <p>
+            This upgraded version of the Lights Out game was developed to provide a more modern, 
+            interactive, and visually appealing experience while keeping the original gameplay 
+            mechanics intact. Lights Out is a grid-based logic puzzle in which clicking a tile 
+            toggles it and its adjacent tiles. Black tiles represent the “off” state, and white 
+            tiles represent the “on” state. The objective is to turn all tiles to the “on” state.
+        </p>
+
+        <p>
+            Numerous enhancements were added to improve usability and gameplay. The interface 
+            includes animations, rounded tiles, shadows, and responsive layout adjustments to 
+            give it a contemporary look. A Dark Mode toggle was implemented for improved visual 
+            accessibility. Sound effects were also incorporated to provide user feedback during 
+            interactions. One major improvement is the ability for the user to choose different 
+            board sizes—from 3×3 up to 10×10—which allows for varying levels of difficulty.
+        </p>
+
+        <p>
+            To ensure every puzzle generated is solvable, the game begins with all tiles turned 
+            on and applies a series of simulated moves. This guarantees that the resulting board 
+            is always completable since every board state is derived from real gameplay actions. 
+            The JavaScript code was rewritten with modular and cleaner functions such as 
+            <code>toggle()</code>, <code>handleClick()</code>, <code>generateSolvableBoard()</code>, 
+            and <code>checkWin()</code>. These improvements make the game easier to understand, 
+            maintain, and extend. This version fulfills all project requirements and provides a 
+            polished modern gameplay experience.
+        </p>
+    </section>
+
+    <footer style="margin-top: 40px; margin-bottom: 40px; opacity: 0.7;">
+        <p>Last updated: <span id="lastModified"></span></p>
+    </footer>
+
+    <!-- SOUND EFFECT -->
+    <audio id="clickSound" 
+           src="https://cdn.pixabay.com/audio/2021/09/20/audio_c3e2f70d91.mp3">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
